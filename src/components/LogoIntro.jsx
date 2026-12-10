@@ -19,9 +19,9 @@ export default function LogoIntro({ onFinish }) {
       }`}
     >
       <div className="flex flex-col items-center px-4 w-full">
-        {/* Aumentamos a largura máxima e a altura do SVG para celulares */}
+        {/* Logo ampliada em celulares; tamanhos maiores mantêm os limites atuais. */}
         <svg
-          className="w-full max-w-[90vw] sm:max-w-md md:max-w-xl h-40 sm:h-48 md:h-56 overflow-visible"
+          className="w-[120vw] max-w-none h-56 sm:w-full sm:max-w-md sm:h-48 md:max-w-xl md:h-56 overflow-visible"
           viewBox="0 0 650 150"
           preserveAspectRatio="xMidYMid meet"
         >
