@@ -8,9 +8,9 @@ export default function Footer() {
       className="w-full bg-black-80 text-white relative overflow-hidden"
       aria-label="Seção de contato e rodapé"
     >
-      <div className="relative w-full bg-black-80 py-20 md:py-12 px-6 overflow-hidden">
+      <div className="relative w-full bg-black-80 pt-20 pb-32 md:py-12 px-6 overflow-hidden">
         {/* Ornamento Superior Esquerdo */}
-        <div className="absolute top-4 left-4 md:top-8 md:left-8 w-28 md:w-36 h-28 md:h-36 pointer-events-none opacity-80 rotate-90" aria-hidden="true">
+        <div className="absolute top-4 left-4 md:top-8 md:left-8 w-28 md:w-36 h-28 md:h-36 pointer-events-none z-0 opacity-80 rotate-90" aria-hidden="true">
           <img
             src={ornamento}
             alt=""
@@ -20,7 +20,7 @@ export default function Footer() {
         </div>
 
         {/* Ornamento Inferior Direito */}
-        <div className="absolute bottom-4 right-4 md:bottom-8 md:right-8 w-28 md:w-36 h-28 md:h-36 pointer-events-none opacity-80 rotate-270" aria-hidden="true">
+        <div className="absolute bottom-4 right-4 md:bottom-8 md:right-8 w-24 h-24 md:w-36 md:h-36 lg:w-44 lg:h-44 pointer-events-none z-0 opacity-80 rotate-270" aria-hidden="true">
           <img
             src={ornamento}
             alt=""
@@ -46,7 +46,7 @@ export default function Footer() {
             Me conta a sua ideia. O próximo traço pode ser o seu.
           </p>
 
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto">
+          <div className="relative z-10 flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto">
             {/* Botão WhatsApp */}
             <BotaoReutilizavel
               href="https://wa.me/554891896670?text=Olá,%20gostaria%20de%20agendar%20um%20horário!"
