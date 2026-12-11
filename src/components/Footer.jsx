@@ -74,7 +74,7 @@ export default function Footer() {
 
             {/* Botão Instagram */}
             <BotaoReutilizavel
-              href="https://www.instagram.com/anabtrix_tattoo/"
+              href="https://www.instagram.com/anabtrix_art?evlk=MTBkNDhoZzFiN2p6OQ=="
               children="Instagram"
               ariaLabel="Abrir o perfil do Instagram da tatuadora"
               isExternal={true}

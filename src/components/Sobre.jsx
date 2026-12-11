@@ -66,7 +66,7 @@ export default function Sobre() {
             </div>
 
             <a
-              href="https://www.instagram.com/anabtrix_tattoo/"
+              href="https://www.instagram.com/anabtrix_art?evlk=MTBkNDhoZzFiN2p6OQ=="
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Abrir o perfil do Instagram da tatuadora em nova aba"
